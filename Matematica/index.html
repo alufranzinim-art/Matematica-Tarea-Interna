@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análisis de Probabilidades N-Reinas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Análisis de Probabilidades: N-Reinas</h1>
+    <p class="sub">Comparativa de Soluciones Totales vs. Únicas</p>
+    
+    <div class="controls">
+        <label>Tamaño n: </label>
+        <input type="number" id="inputN" value="8" min="1" max="14">
+        <button id="btnEjecutar" onclick="ejecutarSimulacion()">Analizar Datos</button>
+    </div>
+
+    <div id="resultado_panel" style="display:none; margin-bottom: 20px;">
+        <button class="nav" onclick="cambiarSolucion(-1)">« Anterior</button>
+        <span style="margin: 0 15px;">Solución <strong id="numSol">0</strong> de <strong id="totalSol">0</strong></span>
+        <button class="nav" onclick="cambiarSolucion(1)">Siguiente »</button>
+    </div>
+
+    <div id="tablero"></div>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+                <tr>
+                    <th>n</th>
+                    <th>Soluciones (Totales / Únicas)</th>
+                    <th>P. Total (%)</th>
+                    <th class="highlight">P. Única (%)</th>
+                    <th>Ratio (T/U)</th>
+                    <th>Tiempo</th>
+                </tr>
+            </thead>
+            <tbody id="cuerpoTabla"></tbody>
+        </table>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
